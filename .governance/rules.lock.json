@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "sha256": "b6ae11d06e3a926ca6354f63468ab7627f5e17d634b6cc78303cc089132ed26c",
+  "version": "1.1.1",
+  "sha256": "5a5b525314e5846d7b8afbc4c8beaaf460ee18453d7b8049f0eeb760d80ed423",
   "project": "rg-grep-compat",
   "source": "user-governance",
   "editable": false
