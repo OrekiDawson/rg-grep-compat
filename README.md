@@ -79,3 +79,6 @@ If you permanently changed PATH in `~/.zshrc`, remove that line. The installer/u
 - Tests check both exit codes and exact stdout/stderr against GNU grep.
 
 License: MIT. See `LICENSE`.
+## 维护与贡献
+
+用途与功能边界见上文；协作、中文提交、验证与发行约定见 [AGENTS.md](AGENTS.md)。依赖更新按月检查 GitHub Actions。请在 PR 中记录真实验证结果和未解决事项。
