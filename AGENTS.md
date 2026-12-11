@@ -13,3 +13,7 @@ C 代码修改运行 `make` 和 `make test`，对比 GNU grep 的退出码、std
 ## 协作与发布
 
 提交使用中文说明，例如 `修复：保留 GNU grep 的错误输出`。文本使用 UTF-8、LF；Makefile 保留 Tab。发行使用语义化版本，说明兼容性、已知限制、实际测试及 SHA-256，不覆盖既有 Tag、Release 或资产。Kody 遵循账号现行全局规则与本仓库边界；审查不替代运行验收，不降低安全门禁。
+
+## 用户级约束继承
+
+适用的开发与公开发布约束继承 [.governance/user-rules.md](.governance/user-rules.md)，版本及 SHA-256 见 [.governance/rules.lock.json](.governance/rules.lock.json)。快照只读，公开 CI 直接读取仓内文件，无需访问私人规则源；用户最新指令优先，项目特有边界不得自行放宽用户级约束。
